@@ -1,0 +1,12 @@
+{
+  "customer_message": "There is a crack on my bathroom ceiling and paint is falling.",
+  "inspection_data": {
+    "area_type": "ceiling",
+    "visible_cracks": true,
+    "surface_damage": true
+  },
+  "thermal_data": {
+    "moisture_level": "low",
+    "cold_spots": false
+  }
+}
